@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration de Zenarmor (OPNsense)",
+        "description": "Saisissez les informations de connexion OPNsense et votre clé API.",
+        "data": {
+          "host": "Hôte (IP ou nom d'hôte)",
+          "port": "Port",
+          "api_key": "Clé API OPNsense",
+          "api_secret": "Secret API OPNsense",
+          "verify_ssl": "Vérifier le certificat SSL",
+          "scan_interval": "Intervalle de rafraîchissement (secondes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter à l'API Zenarmor sur OPNsense.",
+      "invalid_auth": "Clé API ou secret OPNsense invalide.",
+      "unknown": "Erreur inattendue."
+    },
+    "abort": {
+      "already_configured": "Cette instance Zenarmor est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options Zenarmor",
+        "data": {
+          "scan_interval": "Intervalle de rafraîchissement (secondes)"
+        }
+      }
+    }
+  }
+}
