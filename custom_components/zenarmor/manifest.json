@@ -1,19 +1,19 @@
 {
     "domain":  "zenarmor",
     "name":  "Zenarmor (OPNsense)",
+    "codeowners":  [
+                       "@cob94440"
+                   ],
     "config_flow":  true,
     "dependencies":  [
                          "http",
                          "frontend"
                      ],
+    "documentation":  "https://github.com/cob94440/ha-zenarmor",
     "iot_class":  "local_polling",
+    "issue_tracker":  "https://github.com/cob94440/ha-zenarmor/issues",
     "requirements":  [
 
                      ],
-    "version":  "1.0.0",
-    "documentation":  "https://github.com/cob94440/ha-zenarmor",
-    "issue_tracker":  "https://github.com/cob94440/ha-zenarmor/issues",
-    "codeowners":  [
-                       "@cob94440"
-                   ]
+    "version":  "1.0.0"
 }
